@@ -1,0 +1,74 @@
+{
+  "incidents": [
+    {
+      "id": "INC-2024-001",
+      "date": "2024-03-15",
+      "type": "Gas Leak During Maintenance",
+      "zone": "zone_a",
+      "severity": "HIGH",
+      "description": "Methane leak detected during coke oven refractory maintenance. Ventilation system was operating at reduced capacity.",
+      "root_cause": "Improper isolation before maintenance activity. Gas monitoring was intermittent.",
+      "casualties": 0,
+      "near_miss": true,
+      "contributing_factors": ["maintenance_ongoing", "gas_high", "ventilation_degraded"],
+      "corrective_actions": ["Improved gas monitoring protocol", "Mandatory ventilation check before maintenance"],
+      "pattern_tags": ["gas_leak", "maintenance", "ventilation"]
+    },
+    {
+      "id": "INC-2024-002",
+      "date": "2024-07-22",
+      "type": "Hot Work Near Flammable Zone",
+      "zone": "zone_a",
+      "severity": "CRITICAL",
+      "description": "Welding sparks ignited residual gas near coke oven. Small fire controlled within 8 minutes.",
+      "root_cause": "Hot work permit issued without real-time gas monitoring check. Methane level was at 1.2% during welding.",
+      "casualties": 0,
+      "near_miss": false,
+      "contributing_factors": ["hot_work_active", "gas_high", "permit_conflict"],
+      "corrective_actions": ["Real-time gas-permit interlock system", "Mandatory gas clearance before hot work"],
+      "pattern_tags": ["hot_work", "gas_leak", "fire", "permit"]
+    },
+    {
+      "id": "INC-2025-003",
+      "date": "2025-01-10",
+      "type": "Confined Space Entry with Poor Ventilation",
+      "zone": "zone_e",
+      "severity": "HIGH",
+      "description": "Worker experienced dizziness during confined space entry in storage tank. Oxygen level had dropped to 18.5%.",
+      "root_cause": "Ventilation fan malfunction went undetected. Pre-entry gas test was conducted 2 hours before entry.",
+      "casualties": 0,
+      "near_miss": true,
+      "contributing_factors": ["confined_space", "ventilation_degraded", "oxygen_low"],
+      "corrective_actions": ["Continuous air monitoring during confined space work", "Ventilation status interlock with permit system"],
+      "pattern_tags": ["confined_space", "ventilation", "oxygen"]
+    },
+    {
+      "id": "INC-2025-004",
+      "date": "2025-05-18",
+      "type": "Shift Handover Missed Alarm",
+      "zone": "zone_b",
+      "severity": "MEDIUM",
+      "description": "Pressure anomaly alarm in gas compressor was not communicated during shift handover. Pressure continued to rise.",
+      "root_cause": "Manual handover process. Alarm acknowledgment was not verified by incoming shift.",
+      "casualties": 0,
+      "near_miss": true,
+      "contributing_factors": ["shift_change", "unresolved_alarm", "pressure_anomaly"],
+      "corrective_actions": ["Digital handover checklist", "Automated pending alarm transfer"],
+      "pattern_tags": ["shift_handover", "pressure", "alarm"]
+    },
+    {
+      "id": "INC-2025-005",
+      "date": "2025-09-03",
+      "type": "Pressure Anomaly Before Equipment Failure",
+      "zone": "zone_b",
+      "severity": "CRITICAL",
+      "description": "Gas compressor C-101 experienced catastrophic seal failure. Pressure had been deviating 15-22% for 3 hours before failure.",
+      "root_cause": "Gradual pressure build-up was below individual alarm threshold but showed clear trend pattern.",
+      "casualties": 0,
+      "near_miss": false,
+      "contributing_factors": ["pressure_anomaly", "equipment_degradation", "vibration_high"],
+      "corrective_actions": ["Trend-based anomaly detection", "Compound signal analysis for equipment health"],
+      "pattern_tags": ["pressure", "equipment_failure", "vibration"]
+    }
+  ]
+}

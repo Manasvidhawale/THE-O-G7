@@ -1,0 +1,66 @@
+{
+  "shifts": [
+    {
+      "id": "SHIFT-A",
+      "name": "Morning Shift",
+      "start": "06:00",
+      "end": "14:00",
+      "status": "active",
+      "supervisor": "R.K. Mehta",
+      "workers_on_duty": 8,
+      "handover_status": "completed",
+      "pending_alarms": 0,
+      "notes": "All systems normal at shift start"
+    },
+    {
+      "id": "SHIFT-B",
+      "name": "Afternoon Shift",
+      "start": "14:00",
+      "end": "22:00",
+      "status": "upcoming",
+      "supervisor": "S.P. Nair",
+      "workers_on_duty": 0,
+      "handover_status": "pending",
+      "pending_alarms": 0,
+      "notes": ""
+    },
+    {
+      "id": "SHIFT-C",
+      "name": "Night Shift",
+      "start": "22:00",
+      "end": "06:00",
+      "status": "completed",
+      "supervisor": "A.K. Das",
+      "workers_on_duty": 0,
+      "handover_status": "completed",
+      "pending_alarms": 0,
+      "notes": "Minor vibration alert in Zone B at 03:15, resolved by 03:45"
+    }
+  ],
+  "shift_events": [
+    {
+      "timestamp": "2026-06-22T06:15:00",
+      "shift": "SHIFT-A",
+      "event": "Shift handover completed",
+      "details": "All alarms reviewed and cleared"
+    },
+    {
+      "timestamp": "2026-06-22T08:00:00",
+      "shift": "SHIFT-A",
+      "event": "Maintenance team deployed",
+      "details": "Team Delta to Zone C for routine maintenance"
+    },
+    {
+      "timestamp": "2026-06-22T09:00:00",
+      "shift": "SHIFT-A",
+      "event": "Hot work permit activated",
+      "details": "PTW-102 activated for Zone A welding repair"
+    }
+  ],
+  "incident_shift_overrides": {
+    "SHIFT-A": {
+      "pending_alarms": 4,
+      "notes": "CRITICAL: Multiple compound alerts detected in Zone A. Gas levels rising, ventilation degraded."
+    }
+  }
+}

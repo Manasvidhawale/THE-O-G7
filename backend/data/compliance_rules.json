@@ -1,0 +1,109 @@
+{
+  "regulations": [
+    {
+      "id": "OISD-STD-116",
+      "name": "OISD Standard 116",
+      "category": "Fire Protection",
+      "description": "Fire protection facilities for petroleum refineries and oil/gas processing plants",
+      "applicable_zones": ["zone_a", "zone_b", "zone_e"]
+    },
+    {
+      "id": "OISD-GDN-206",
+      "name": "OISD Guideline 206",
+      "category": "Safety Instrumented Systems",
+      "description": "Guidelines for safety instrumented systems in hydrocarbon industry",
+      "applicable_zones": ["zone_a", "zone_b", "zone_d", "zone_e"]
+    },
+    {
+      "id": "FA-SEC-7A",
+      "name": "Factory Act Section 7A",
+      "category": "General Duties",
+      "description": "General duties of occupier regarding health and safety of workers",
+      "applicable_zones": ["zone_a", "zone_b", "zone_c", "zone_d", "zone_e", "zone_f"]
+    },
+    {
+      "id": "FA-SEC-41B",
+      "name": "Factory Act Section 41B",
+      "category": "Emergency Standards",
+      "description": "Emergency standards and procedures for hazardous processes",
+      "applicable_zones": ["zone_a", "zone_b", "zone_e"]
+    },
+    {
+      "id": "DGMS-CIRC-03",
+      "name": "DGMS Circular 03/2020",
+      "category": "Gas Safety",
+      "description": "Guidelines for gas testing, monitoring and personal protection in mines and allied industries",
+      "applicable_zones": ["zone_a", "zone_b", "zone_e", "zone_f"]
+    },
+    {
+      "id": "DGMS-TECH-07",
+      "name": "DGMS Technical Circular 07",
+      "category": "Confined Space",
+      "description": "Safety precautions for confined space entry including ventilation and gas monitoring",
+      "applicable_zones": ["zone_a", "zone_e"]
+    }
+  ],
+  "compliance_checklist": [
+    {
+      "id": "CHK-001",
+      "item": "Gas monitoring active",
+      "category": "Monitoring",
+      "regulation_ref": "DGMS-CIRC-03",
+      "status": "compliant",
+      "last_verified": "2026-06-22T06:00:00"
+    },
+    {
+      "id": "CHK-002",
+      "item": "Permit validation completed",
+      "category": "Permits",
+      "regulation_ref": "FA-SEC-41B",
+      "status": "compliant",
+      "last_verified": "2026-06-22T06:00:00"
+    },
+    {
+      "id": "CHK-003",
+      "item": "Emergency response team notified",
+      "category": "Emergency",
+      "regulation_ref": "FA-SEC-41B",
+      "status": "compliant",
+      "last_verified": "2026-06-22T06:00:00"
+    },
+    {
+      "id": "CHK-004",
+      "item": "Evacuation route verified",
+      "category": "Emergency",
+      "regulation_ref": "OISD-STD-116",
+      "status": "compliant",
+      "last_verified": "2026-06-22T06:00:00"
+    },
+    {
+      "id": "CHK-005",
+      "item": "PPE compliance checked",
+      "category": "Personnel",
+      "regulation_ref": "FA-SEC-7A",
+      "status": "compliant",
+      "last_verified": "2026-06-22T06:00:00"
+    },
+    {
+      "id": "CHK-006",
+      "item": "Incident evidence preserved",
+      "category": "Documentation",
+      "regulation_ref": "DGMS-CIRC-03",
+      "status": "compliant",
+      "last_verified": "2026-06-22T06:00:00"
+    },
+    {
+      "id": "CHK-007",
+      "item": "Corrective action assigned",
+      "category": "Follow-up",
+      "regulation_ref": "FA-SEC-7A",
+      "status": "compliant",
+      "last_verified": "2026-06-22T06:00:00"
+    }
+  ],
+  "incident_compliance_overrides": {
+    "CHK-002": { "status": "non-compliant" },
+    "CHK-003": { "status": "pending" },
+    "CHK-006": { "status": "pending" }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "zones": {
+    "zone_a": {
+      "id": "zone_a",
+      "name": "Zone A: Coke Oven Battery",
+      "sensors": {
+        "co_ppm": 12,
+        "ch4_percent": 0.3,
+        "h2s_ppm": 2,
+        "temperature_c": 45,
+        "pressure_bar": 5.2,
+        "vibration_mm_s": 2.1,
+        "ventilation_status": "active",
+        "alarm_status": "normal",
+        "humidity_percent": 55,
+        "oxygen_percent": 20.9
+      },
+      "thresholds": {
+        "co_ppm": 50,
+        "ch4_percent": 1.0,
+        "h2s_ppm": 10,
+        "temperature_c": 65,
+        "pressure_bar_deviation": 20,
+        "vibration_mm_s": 7.0
+      }
+    },
+    "zone_b": {
+      "id": "zone_b",
+      "name": "Zone B: Gas Compressor Area",
+      "sensors": {
+        "co_ppm": 8,
+        "ch4_percent": 0.2,
+        "h2s_ppm": 1,
+        "temperature_c": 38,
+        "pressure_bar": 12.5,
+        "vibration_mm_s": 3.8,
+        "ventilation_status": "active",
+        "alarm_status": "normal",
+        "humidity_percent": 48,
+        "oxygen_percent": 20.8
+      },
+      "thresholds": {
+        "co_ppm": 50,
+        "ch4_percent": 1.0,
+        "h2s_ppm": 10,
+        "temperature_c": 65,
+        "pressure_bar_deviation": 20,
+        "vibration_mm_s": 7.0
+      }
+    },
+    "zone_c": {
+      "id": "zone_c",
+      "name": "Zone C: Maintenance Bay",
+      "sensors": {
+        "co_ppm": 5,
+        "ch4_percent": 0.1,
+        "h2s_ppm": 0.5,
+        "temperature_c": 32,
+        "pressure_bar": 1.0,
+        "vibration_mm_s": 1.2,
+        "ventilation_status": "active",
+        "alarm_status": "normal",
+        "humidity_percent": 60,
+        "oxygen_percent": 20.9
+      },
+      "thresholds": {
+        "co_ppm": 50,
+        "ch4_percent": 1.0,
+        "h2s_ppm": 10,
+        "temperature_c": 65,
+        "pressure_bar_deviation": 20,
+        "vibration_mm_s": 7.0
+      }
+    },
+    "zone_d": {
+      "id": "zone_d",
+      "name": "Zone D: Control Room",
+      "sensors": {
+        "co_ppm": 2,
+        "ch4_percent": 0.0,
+        "h2s_ppm": 0,
+        "temperature_c": 24,
+        "pressure_bar": 1.0,
+        "vibration_mm_s": 0.3,
+        "ventilation_status": "active",
+        "alarm_status": "normal",
+        "humidity_percent": 45,
+        "oxygen_percent": 20.9
+      },
+      "thresholds": {
+        "co_ppm": 50,
+        "ch4_percent": 1.0,
+        "h2s_ppm": 10,
+        "temperature_c": 65,
+        "pressure_bar_deviation": 20,
+        "vibration_mm_s": 7.0
+      }
+    },
+    "zone_e": {
+      "id": "zone_e",
+      "name": "Zone E: Storage Tank Area",
+      "sensors": {
+        "co_ppm": 15,
+        "ch4_percent": 0.4,
+        "h2s_ppm": 3,
+        "temperature_c": 42,
+        "pressure_bar": 8.0,
+        "vibration_mm_s": 1.5,
+        "ventilation_status": "active",
+        "alarm_status": "normal",
+        "humidity_percent": 52,
+        "oxygen_percent": 20.8
+      },
+      "thresholds": {
+        "co_ppm": 50,
+        "ch4_percent": 1.0,
+        "h2s_ppm": 10,
+        "temperature_c": 65,
+        "pressure_bar_deviation": 20,
+        "vibration_mm_s": 7.0
+      }
+    },
+    "zone_f": {
+      "id": "zone_f",
+      "name": "Zone F: Utility Area",
+      "sensors": {
+        "co_ppm": 6,
+        "ch4_percent": 0.15,
+        "h2s_ppm": 1,
+        "temperature_c": 35,
+        "pressure_bar": 3.0,
+        "vibration_mm_s": 2.0,
+        "ventilation_status": "active",
+        "alarm_status": "normal",
+        "humidity_percent": 58,
+        "oxygen_percent": 20.9
+      },
+      "thresholds": {
+        "co_ppm": 50,
+        "ch4_percent": 1.0,
+        "h2s_ppm": 10,
+        "temperature_c": 65,
+        "pressure_bar_deviation": 20,
+        "vibration_mm_s": 7.0
+      }
+    }
+  },
+  "incident_scenario": {
+    "zone_a": {
+      "sensors": {
+        "co_ppm": 72,
+        "ch4_percent": 1.8,
+        "h2s_ppm": 18,
+        "temperature_c": 78,
+        "pressure_bar": 6.7,
+        "vibration_mm_s": 8.5,
+        "ventilation_status": "degraded",
+        "alarm_status": "active",
+        "humidity_percent": 72,
+        "oxygen_percent": 19.1
+      }
+    },
+    "zone_b": {
+      "sensors": {
+        "co_ppm": 28,
+        "ch4_percent": 0.6,
+        "h2s_ppm": 5,
+        "temperature_c": 52,
+        "pressure_bar": 14.8,
+        "vibration_mm_s": 5.2,
+        "ventilation_status": "active",
+        "alarm_status": "warning",
+        "humidity_percent": 55,
+        "oxygen_percent": 20.5
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "workers": [
+    {
+      "id": "WRK-001",
+      "name": "Rajesh Kumar",
+      "role": "Welder",
+      "zone": "zone_c",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Hot Work", "Confined Space"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-002",
+      "name": "Suresh Patel",
+      "role": "Welder Assistant",
+      "zone": "zone_c",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Hot Work"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-003",
+      "name": "Amit Singh",
+      "role": "Safety Inspector",
+      "zone": "zone_e",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Confined Space", "Gas Testing"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-004",
+      "name": "Vikram Sharma",
+      "role": "Control Room Operator",
+      "zone": "zone_d",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["SCADA Operations"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-005",
+      "name": "Pradeep Yadav",
+      "role": "Maintenance Technician",
+      "zone": "zone_c",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Maintenance", "Electrical"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-006",
+      "name": "Manoj Tiwari",
+      "role": "Maintenance Technician",
+      "zone": "zone_c",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Maintenance"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-007",
+      "name": "Deepak Verma",
+      "role": "Tank Inspector",
+      "zone": "zone_e",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Confined Space", "NDT"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-008",
+      "name": "Sanjay Gupta",
+      "role": "Electrician",
+      "zone": "zone_f",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Electrical", "High Voltage"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-009",
+      "name": "Anand Mishra",
+      "role": "Compressor Technician",
+      "zone": "zone_b",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Maintenance", "Gas Safety"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-010",
+      "name": "Ravi Chauhan",
+      "role": "Instrument Technician",
+      "zone": "zone_b",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["Instrumentation", "Calibration"],
+      "status": "active"
+    },
+    {
+      "id": "WRK-011",
+      "name": "Karan Joshi",
+      "role": "Welder",
+      "zone": "zone_d",
+      "shift": "B",
+      "ppe_status": "compliant",
+      "certification": ["Hot Work"],
+      "status": "standby"
+    },
+    {
+      "id": "WRK-012",
+      "name": "Nitin Rawat",
+      "role": "Safety Officer",
+      "zone": "zone_d",
+      "shift": "A",
+      "ppe_status": "compliant",
+      "certification": ["All"],
+      "status": "active"
+    }
+  ],
+  "incident_worker_overrides": {
+    "WRK-001": { "zone": "zone_a" },
+    "WRK-002": { "zone": "zone_a" }
+  }
+}

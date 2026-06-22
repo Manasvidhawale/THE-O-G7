@@ -1,0 +1,130 @@
+{
+  "equipment": [
+    {
+      "id": "EQP-001",
+      "name": "Coke Oven Battery #1",
+      "zone": "zone_a",
+      "type": "Oven",
+      "status": "operational",
+      "last_maintenance": "2026-06-15",
+      "next_maintenance": "2026-07-15",
+      "health_score": 85,
+      "critical": true
+    },
+    {
+      "id": "EQP-002",
+      "name": "Gas Recovery System",
+      "zone": "zone_a",
+      "type": "Gas Processing",
+      "status": "operational",
+      "last_maintenance": "2026-06-10",
+      "next_maintenance": "2026-07-10",
+      "health_score": 78,
+      "critical": true
+    },
+    {
+      "id": "EQP-003",
+      "name": "Ventilation Fan Unit A",
+      "zone": "zone_a",
+      "type": "Ventilation",
+      "status": "operational",
+      "last_maintenance": "2026-06-18",
+      "next_maintenance": "2026-07-18",
+      "health_score": 92,
+      "critical": true
+    },
+    {
+      "id": "EQP-004",
+      "name": "Gas Compressor C-101",
+      "zone": "zone_b",
+      "type": "Compressor",
+      "status": "operational",
+      "last_maintenance": "2026-06-12",
+      "next_maintenance": "2026-07-12",
+      "health_score": 88,
+      "critical": true
+    },
+    {
+      "id": "EQP-005",
+      "name": "Gas Compressor C-102",
+      "zone": "zone_b",
+      "type": "Compressor",
+      "status": "operational",
+      "last_maintenance": "2026-06-08",
+      "next_maintenance": "2026-07-08",
+      "health_score": 82,
+      "critical": true
+    },
+    {
+      "id": "EQP-006",
+      "name": "Overhead Crane MC-01",
+      "zone": "zone_c",
+      "type": "Crane",
+      "status": "operational",
+      "last_maintenance": "2026-06-20",
+      "next_maintenance": "2026-07-20",
+      "health_score": 95,
+      "critical": false
+    },
+    {
+      "id": "EQP-007",
+      "name": "SCADA Control Panel",
+      "zone": "zone_d",
+      "type": "Control System",
+      "status": "operational",
+      "last_maintenance": "2026-06-01",
+      "next_maintenance": "2026-07-01",
+      "health_score": 98,
+      "critical": true
+    },
+    {
+      "id": "EQP-008",
+      "name": "Storage Tank T-201",
+      "zone": "zone_e",
+      "type": "Storage Tank",
+      "status": "operational",
+      "last_maintenance": "2026-06-05",
+      "next_maintenance": "2026-07-05",
+      "health_score": 90,
+      "critical": true
+    },
+    {
+      "id": "EQP-009",
+      "name": "Storage Tank T-202",
+      "zone": "zone_e",
+      "type": "Storage Tank",
+      "status": "operational",
+      "last_maintenance": "2026-06-07",
+      "next_maintenance": "2026-07-07",
+      "health_score": 87,
+      "critical": true
+    },
+    {
+      "id": "EQP-010",
+      "name": "Boiler Unit B-01",
+      "zone": "zone_f",
+      "type": "Boiler",
+      "status": "operational",
+      "last_maintenance": "2026-06-14",
+      "next_maintenance": "2026-07-14",
+      "health_score": 91,
+      "critical": false
+    },
+    {
+      "id": "EQP-011",
+      "name": "Water Treatment Plant",
+      "zone": "zone_f",
+      "type": "Water Treatment",
+      "status": "operational",
+      "last_maintenance": "2026-06-16",
+      "next_maintenance": "2026-07-16",
+      "health_score": 94,
+      "critical": false
+    }
+  ],
+  "incident_equipment_overrides": {
+    "EQP-001": { "status": "warning", "health_score": 42 },
+    "EQP-002": { "status": "critical", "health_score": 28 },
+    "EQP-003": { "status": "degraded", "health_score": 35 }
+  }
+}
